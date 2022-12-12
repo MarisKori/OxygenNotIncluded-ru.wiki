@@ -1,0 +1,1 @@
+style="KKEYWORD" заменяется на color=#C38802
